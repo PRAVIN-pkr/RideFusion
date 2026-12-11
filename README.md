@@ -1,5 +1,7 @@
 # RideFusion 🚕
 
+**Live Demo:** [ride-fusion.vercel.app](https://ride-fusion.vercel.app/)
+
 RideFusion is a smart ride-comparison web application that brings multiple ride-hailing platforms (**Uber**, **Ola**, and **Rapido**) into one place. It helps users compare fares, travel distance, estimated arrival time (ETA), and available vehicle options (**Bike**, **Auto**, **EV**, **Car**).
 
 ## ✨ Features
