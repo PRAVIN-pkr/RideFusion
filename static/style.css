@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Segoe UI;background:#111;color:#fff}
+.container{max-width:420px;margin:auto;padding:20px}
+.card{background:#1c1c1c;padding:20px;border-radius:16px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+input,button{width:100%;padding:12px;margin-top:10px;border-radius:10px;border:none}
+input{background:#2a2a2a;color:#fff}
+button{background:#f9c74f;font-weight:bold;cursor:pointer}
+button:hover{background:#ffd166}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.vehicle{background:#1f1f1f;padding:20px;text-align:center;border-radius:14px;transition:.3s}
+.vehicle:hover{background:#333;transform:scale(1.05)}

@@ -1,0 +1,9 @@
+
+<html><head><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="container"><div class="card">
+<h3>Distance: {{distance}} KM</h3>
+{% for k,v in fares.items() %}
+<p>{{k}} : ₹{{v}}</p>
+{% endfor %}
+<a href="/payment"><button>Proceed to Payment</button></a>
+</div></div></body></html>

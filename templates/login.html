@@ -1,0 +1,31 @@
+
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<div class="card">
+<h2>Login with OTP</h2>
+
+<form method="post">
+<input type="text" name="mobile" placeholder="Enter Mobile Number" value="{{mobile}}" required><br>
+
+<button type="submit" name="action" value="send" style="margin-top:10px;">
+Send OTP
+</button><br><br>
+
+<input type="text" name="otp" placeholder="Enter OTP" value="{{otp}}"><br>
+
+<button type="submit" name="action" value="verify">
+Submit
+</button>
+
+</form>
+
+<p style="color:red;">{{message}}</p>
+
+</div>
+</div>
+</body>
+</html>
